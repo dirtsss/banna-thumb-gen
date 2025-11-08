@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "RzQnM6KTK8Y=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\demax\\source\\repos\\bannathumbgen\\bannathumbgen\\bannathumbgen.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\demax\\.nuget\\packages\\microsoft.win32.systemevents\\9.0.10\\microsoft.win32.systemevents.9.0.10.nupkg.sha512",
+    "C:\\Users\\demax\\.nuget\\packages\\system.drawing.common\\9.0.10\\system.drawing.common.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}

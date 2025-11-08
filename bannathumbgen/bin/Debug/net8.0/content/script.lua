@@ -1,0 +1,1 @@
+game.Lighting.TimeOfDay = '12:00:00' game.Lighting.Brightness = 2 game.GuiRoot:Remove() game:GetObjects('rbxasset://transsky.rbxm')[1].Parent = game.Lighting game.Players:CreateLocalPlayer(0):LoadCharacter()

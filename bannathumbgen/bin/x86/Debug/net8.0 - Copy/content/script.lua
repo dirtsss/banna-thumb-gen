@@ -1,0 +1,1 @@
+game:GetObjects('rbxasset://greensky.rbxm')[1].Parent=game.Lighting game.Lighting.TimeOfDay='12:00:00' game.GuiRoot:Remove() game.Players:CreateLocalPlayer(0):LoadCharacter() local sht = game.Players.LocalPlayer.Character.Head.Mesh:Clone() sht.Scale = Vector3.new(6.25, 1.25, 6.25) sht.Parent = game.Players.LocalPlayer.Character.Torso  
